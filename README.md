@@ -78,7 +78,7 @@ Reboot-Earth/
 
 ### Option 1: Quick Installation via Pre-built APK (`Reboot_Earth.apk`)
 
-A pre-built APK file [`Reboot_Earth.apk`](Reboot_Earth.apk) is included directly in the root directory of this repository for instant testing.
+A pre-built APK file [`Reboot_Earth.apk`](https://1drv.ms/f/c/06a5d13854c0d26c/IgDDuQwZBQ1iSbGl-lWqY4YZAVXhjRl2YA44ahtfESTViZQ?e=uCJ8KK) is included directly in the root directory of this repository for instant testing.
 
 #### Method A: Direct Install on Android Device
 1. Transfer `Reboot_Earth.apk` to your Android phone or device.
